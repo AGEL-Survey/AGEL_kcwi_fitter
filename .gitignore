@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+kcwilensfit_output/
+kcwilensfit_demo/
+*.fits
+!kcwilensfit/data/kc96/*.fits
+docs/_build/
