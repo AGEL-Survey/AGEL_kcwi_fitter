@@ -1,5 +1,7 @@
 # kcwilensfit — redshifts and kinematics of strong lenses from KCWI/KCRM cubes
 
+[![Documentation Status](https://readthedocs.org/projects/agel-kcwi-fitter/badge/?version=latest)](https://agel-kcwi-fitter.readthedocs.io/en/latest/)
+
 An end-to-end, compound-lens-aware pipeline for **Keck/KCWI (blue) + KCRM (red)** integral-field
 data of gravitational lenses. It takes reduced cubes and produces, for every deflector and every
 lensed source image,
