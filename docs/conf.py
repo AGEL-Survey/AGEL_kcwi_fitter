@@ -43,6 +43,7 @@ intersphinx_mapping = {
     "astropy": ("https://docs.astropy.org/en/stable/", None),
 }
 
-html_theme = "furo"
+html_theme = "sphinx_rtd_theme"
+html_theme_options = {'navigation_depth': 3}
 html_title = f"kcwilensfit {release}"
 html_static_path = ["_static"]
